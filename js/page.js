@@ -1,3 +1,11 @@
+// Optional images (photo, signature): remove the slot if the file is missing.
+// Runs right away (not on DOMContentLoaded) so an image that already failed is caught too.
+document.querySelectorAll('[data-optional] img').forEach((img) => {
+  const drop = () => { const slot = img.closest('[data-optional]'); if (slot) slot.remove(); };
+  if (img.complete && img.naturalWidth === 0) drop();
+  else img.addEventListener('error', drop);
+});
+
 // Page chrome: Work tabs (Programs | How I work), section dock (shown after
 // the hero, highlights the section in view) and bento tile animations (hover on desktop,
 // once on scroll-in on touch screens).
