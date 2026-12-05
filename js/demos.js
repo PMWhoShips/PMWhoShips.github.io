@@ -30,7 +30,7 @@ const FILMS = {
       { at: 0, when: 'Before', title: 'A week in a lab', text: 'Samples went to a lab. Results came back a week or more later.' },
       { at: 0.2, when: '2026', title: 'Testing moved to the site', text: 'A web portal and two mobile apps, so a sample could be tested where it was collected.' },
       { at: 0.42, when: '2026', title: 'A quality ladder', text: 'Internal QA, then tester sign-off, then client review, before anything reached the field.' },
-      { at: 0.64, when: '22 May 2026', title: 'Live', text: 'In production, then running at three sites.' },
+      { at: 0.64, when: 'May 2026', title: 'Live', text: 'In production, then running at three sites.' },
       { at: 0.82, when: '2026', title: 'Minutes, not a week', text: '2K+ samples tested, with results in minutes on site.' }
     ]
   },
